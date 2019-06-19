@@ -1,5 +1,3 @@
-# propertyWrapper
-
 - swift-evolution의 proposal 중 [SE-0258](https://github.com/apple/swift-evolution/blob/master/proposals/0258-property-wrappers.md) 의 내용입니다.
 
 - `propertyWrapper` 와 `propertyDelegate` 는 동일한 것입니다만, `propertyWrapper` 로 개정된다고 합니다. (참고 : https://stackoverflow.com/questions/56510768/difference-between-propertydelegate-and-propertywrapper)

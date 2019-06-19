@@ -1,5 +1,3 @@
-## MVVM
-
 View와 Model의 관계를 끊고, View를 추상화한 ViewModel를 구현하였습니다.
 
 ### View

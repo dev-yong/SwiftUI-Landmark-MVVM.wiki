@@ -22,4 +22,4 @@
 - [Introducing Combine](https://developer.apple.com/videos/play/wwdc2019/722)
 - [Combine in Practice](https://developer.apple.com/videos/play/wwdc2019/721)
 - [Introducing Combine and Advances in Foundation](https://developer.apple.com/videos/play/wwdc2019/711)
-- [Integrating SwiftUI](
+- [Integrating SwiftUI](https://developer.apple.com/videos/play/wwdc2019/231/)

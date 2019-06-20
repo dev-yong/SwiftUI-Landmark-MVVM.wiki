@@ -2,9 +2,10 @@
   * [MVVM](./MVVM)
   * SwiftUI
       * [DynamicViewProperty](./SwiftUI-DynamicViewProperty)
-        * [State](./SwiftUI-State)
-        * [ObjectBinding](./SwiftUI-ObjectBinding)
-        * [EnvironmentObject](./SwiftUI-EnvironmentObject)
+      * [BindingConvertible](./SwiftUI-BindingConvertible)
+      * [State](./SwiftUI-State)
+      * [ObjectBinding](./SwiftUI-ObjectBinding)
+      * [EnvironmentObject](./SwiftUI-EnvironmentObject)
 
 - Combine
   - [Publisher](./Combine-Publisher)

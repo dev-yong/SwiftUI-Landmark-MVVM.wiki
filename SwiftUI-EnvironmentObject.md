@@ -4,7 +4,6 @@
 ///
 /// - Precondition: A model must be provided on an ancestor view by calling
 ///     `store(model:)`.
-@available(iOS 13.0, OSX 10.15, tvOS 13.0, watchOS 6.0, *)
 @propertyDelegate @dynamicMemberLookup public struct EnvironmentObject<BindableObjectType> : DynamicViewProperty where BindableObjectType : BindableObject {
 
     /// The current model supplied by an ancestor view.

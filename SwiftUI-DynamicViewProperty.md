@@ -4,12 +4,9 @@
 
 ```swift
 public protocol DynamicViewProperty {
-
-    /// Called immediately before the view's body() function is
-    /// executed, after updating the values of any link variables
-    /// stored in `self`.
     mutating func update()
 }
 ```
 
 https://developer.apple.com/documentation/swiftui/dynamicviewproperty
+

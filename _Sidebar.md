@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [MVVM](./MVVM)
-  * SwiftUI
+  * [SwiftUI](./SwiftUI)
       * [DynamicViewProperty](./SwiftUI-DynamicViewProperty)
       * [BindingConvertible](./SwiftUI-BindingConvertible)
       * [State](./SwiftUI-State)

@@ -8,3 +8,6 @@
   - [ObjectBinding\<BindableObject\>](./SwiftUI-ObjectBinding)
   - [EnvironmentObject\<BindableObject\>](./SwiftUI-EnvironmentObject)
 
+- [BindableObject](./SwiftUI-BindableObject)
+    - [ObjectBinding\<BindableObject\>](./SwiftUI-ObjectBinding)
+    - [EnvironmentObject\<BindableObject\>](./SwiftUI-EnvironmentObject)

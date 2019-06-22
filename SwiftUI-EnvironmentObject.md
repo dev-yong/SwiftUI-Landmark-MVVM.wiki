@@ -1,22 +1,14 @@
 ```swift
-/// A linked View property that reads a `BindableObject` supplied by an ancestor
-/// view that will automatically invalidate its view when the object changes.
-///
-/// - Precondition: A model must be provided on an ancestor view by calling
-///     `store(model:)`.
 @propertyDelegate @dynamicMemberLookup public struct EnvironmentObject<BindableObjectType> : DynamicViewProperty where BindableObjectType : BindableObject {
 
     /// The current model supplied by an ancestor view.
     @inlinable public var value: BindableObjectType { get }
-
-    public var delegateValue: ObjectBinding<BindableObjectType>.Wrapper { get }
-
-    public var storageValue: ObjectBinding<BindableObjectType>.Wrapper { get }
-
     public init()
-
-    /// Creates a new `Binding` focused on `Subject` using a key path.
-    public subscript<Subject>(dynamicMember keyPath: ReferenceWritableKeyPath<BindableObjectType, Subject>) -> Binding<Subject> { get }
 }
 ```
+
+- 상위의 `View` 에서 제공하는 `BindableOjbect` 를 사용하여, 해당 `BindableObject` 가 변경될 때마다 현재의 `View` 를 무효화하는 `DynamicViewProperty` 입니다.
+- `EnvironmentObject` 는 상위 `View` 에서 `environmentObject(_:)` 를 호출하여 설정해야합니다.
+
+https://developer.apple.com/documentation/swiftui/environmentobject
 

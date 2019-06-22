@@ -1,27 +1,11 @@
 ```swift
-/// A value and a means to mutate it.
-@available(iOS 13.0, OSX 10.15, tvOS 13.0, watchOS 6.0, *)
-@propertyDelegate public struct Binding<Value> {
-
-    /// The transaction used for any changes to the binding's value.
-    public var transaction: Transaction
-
-    /// The value referenced by the binding. Assignments to the value
-    /// will be immediately visible on reading (assuming the binding
-    /// represents a mutable location), but the view changes they cause
-    /// may be processed asynchronously to the assignment.
-    public var value: Value { get nonmutating set }
-
-    /// Initializes from functions to read and write the value.
-    public init(getValue: @escaping () -> Value, setValue: @escaping (Value) -> Void)
-
-    /// Initializes from functions to read and write the value.
-    public init(getValue: @escaping () -> Value, setValue: @escaping (Value, Transaction) -> Void)
-
-    /// Creates a binding with an immutable `value`.
-    public static func constant(_ value: Value) -> Binding<Value>
-}
+@propertyDelegate public struct Binding<Value>
 ```
+
+- 값을 변형할 수 있는 방법을 제공하는 값의 관리자입니다.
+- `Binding` 을 이용하여 view와 model간에 two-way connection을 만들 수 있습니다.
+
+![image-20190621200358203](./image/Binding_Two_Way.png)
 
 https://developer.apple.com/documentation/swiftui/binding
 
